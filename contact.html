@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/devis.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo"><i class="fa-solid fa-chart-line"></i>VelTrio</a>
+            <nav class="nav">
+                <a href="index.html">Accueil</a>
+                <a href="produits.html">Produits</a>
+                <a href="apropos.html">À propos</a>
+                <a href="contact.html">Contact</a>
+                <a href="devis.html" class="btn-nav">Demander un devis</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container intro">
+            <h1>Parlons de <span>votre besoin</span></h1>
+            <p>Une question ? Ecrivez nous, nous répondons rapidement.</p>
+        </section>
+
+        <section class="container layout">
+            <form class="card form" action="" method="post">
+                <div class="row">
+                    <div class="field">
+                        <label for="nom">Nom et prénom</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-user" aria-hidden="true"></i>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom et prénom" autocomplete="name" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="email">E-mail</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <input type="email" id="email" name="email" placeholder="exemple@gmail.com" autocomplete="email" required>
+                        </div>
+                    </div>
+                </div>
+
+                
+
+                
+
+               
+
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Ecrivez votre message" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                    Envoyer le message
+                </button>
+               
+            </form>
+
+            <aside class="card side">
+                <h2>Nos coordonées</h2>
+                <div class="side-item">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    <div><strong>Téléphone</strong><p><a href="https://wa.me/2250545532024" >+2250545532024</a></p></div>
+                </div>
+                <div class="side-item">
+                    <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                    <div><strong>E-mail</strong><p><a href="mailto.daoisaac66@gmail.com">daoisaac66@gmail.com</a></p></div>
+                </div>
+                <div class="side-item">
+                    <span class="icon"><i class="fa-solid fa-clock"></i></span>
+                    <div><strong>Horaires</strong><p>Lundi au vendredi, 8h - 18h</p></div>
+                </div> 
+                 <h2>Suivez nous</h2>
+                <div class="side-item">
+                    <span class="icon"><a href="https://www.facebook.com/Tahirou Dao" aria-label="Facebook" target="_blank"><i class="fa-brands fa-facebook"></i></a></span>
+                    <span class="icon"><a href="https://www.instagram.com/Dao Tahirou isaac" aria-label="instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a></span>
+                    <span class="icon"><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></span>
+                    <span class="icon"><a href="https://www.threads.net/@Dao Tahirou isaac" aria-label="threads" target="_blank"><i class="fa-brands fa-threads"></i></a></span>
+                </div>
+            </aside>
+            
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <strong>VelTrio</strong>
+            <span>© 2026 VelTrio. Tous droits réservés.</span>
+        </div>
+    </footer>
+    <script src="JavaScript/contact.js"></script>
+</body>
+</html>

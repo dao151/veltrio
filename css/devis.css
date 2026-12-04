@@ -1,0 +1,368 @@
+:root {
+    --primary: #0B5CF0;
+    --primary-hover: #0848C4;
+    --navy: #0F1E4A;
+    --night: #111C3A;
+    --pale: #EAF1FD;
+    --white: #ffffff;
+    --text: #3E4C6D;
+    --muted: #64748B;
+    --field-bg: #F8FAFC;
+    --border: #CBD5E1;
+}
+
+*, 
+*::before, 
+*::after { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--pale);
+    color: var(--navy);
+    line-height: 1.5;
+}
+
+a { 
+    color: inherit; 
+    text-decoration: none; 
+}
+
+.container {
+    width: min(100% - 48px, 1160px); 
+    margin: 0 auto; 
+}
+.intro span{
+    color: var(--primary);
+}
+
+/* ---------- En-tête ---------- */
+.site-header {
+    background: var(--white); 
+    padding: 20px 0; 
+}
+.header-inner {
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 16px; 
+    align-items: center; 
+    justify-content: space-between; 
+}
+.logo {
+     
+    font-weight: 800; 
+    font-size: 24px; 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+}
+.logo i { 
+    color: var(--primary); 
+}
+.nav {
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 28px; 
+    align-items: center; 
+    font-size: 15px; 
+    font-weight: 500; 
+}
+.btn-nav {
+    background: var(--primary); 
+    color: var(--white); 
+    padding: 12px 22px; 
+    border-radius: 8px; 
+    font-weight: 700; 
+}
+.btn-nav:hover {
+    background: var(--primary-hover); 
+}
+
+/* ---------- Titre ---------- */
+.intro {
+    text-align: center; 
+    padding: 56px 0 24px; 
+}
+.intro h1 { 
+    font-size: clamp(32px, 4.5vw, 46px); 
+    font-weight: 800; 
+    letter-spacing: -1.2px; 
+    margin-bottom: 12px; 
+}
+.intro p { 
+    font-size: 18px; 
+    color: var(--text); 
+}
+
+/* ---------- Mise en page ---------- */
+.layout { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 28px; 
+    align-items: flex-start; 
+    padding: 24px 0 64px; 
+}
+.card { 
+    background: var(--white); 
+    border-radius: 16px; 
+    box-shadow: 0 10px 30px rgba(15, 30, 74, 0.08); 
+}
+.form { 
+    flex: 2 1 560px; 
+    padding: 32px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 24px; 
+}
+.side {
+    flex: 1 1 300px; 
+    padding: 28px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 22px; 
+}
+
+/* ---------- Champs ---------- */
+.row {
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+}
+.row .field {
+    flex: 1 1 240px; 
+}
+.field { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 8px; 
+    border: none; 
+}
+label, legend {
+    font-size: 14px; 
+    font-weight: 600; 
+}
+.input-wrap { 
+    position: relative; 
+}
+.input-wrap i { 
+    position: absolute; 
+    left: 14px; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    color: var(--muted); 
+    pointer-events: none; 
+}
+
+input[type="text"], input[type="email"], input[type="tel"], textarea {
+    width: 100%;
+    font: inherit;
+    color: var(--navy);
+    background: var(--field-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.input-wrap input {
+    padding-left: 42px; 
+}
+textarea { 
+    resize: vertical; 
+    min-height: 130px; 
+}
+::placeholder { 
+    color: var(--muted); 
+    opacity: 0.8; 
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    background: var(--white);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(11, 92, 240, 0.18);
+}
+input:user-invalid, textarea:user-invalid { 
+    border-color: #DC2626; 
+}
+
+/* ---------- Choix (service, budget) ---------- */
+.chips { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+    margin-top: 4px; 
+}
+.chip input { 
+    position: absolute; 
+    opacity: 0; 
+    pointer-events: none; 
+}
+.chip span {
+    display: inline-block;
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 10px 20px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.chip span:hover { 
+    border-color: var(--primary); 
+}
+.chip input:checked + span {
+    border-color: var(--primary); 
+    color: var(--white); 
+    background: var(--primary); 
+}
+.chip input:focus-visible + span { 
+    outline: 3px solid var(--navy); 
+    outline-offset: 3px; 
+}
+
+/* ---------- Bouton ---------- */
+.btn {
+    display: inline-flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 10px;
+    font: inherit; 
+    font-weight: 700; 
+    font-size: 16px;
+    color: var(--white); 
+    background: var(--primary);
+    border: none; 
+    border-radius: 999px; 
+    padding: 16px; 
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.btn:hover { 
+    background: var(--primary-hover); 
+}
+.btn:focus-visible { 
+    outline: 3px solid var(--navy); 
+    outline-offset: 3px; 
+}
+.note { 
+    font-size: 13px; 
+    color: var(--muted); 
+    text-align: center; 
+}
+
+/* ---------- Encadré ---------- */
+.side h2 { 
+    font-size: 22px; 
+    font-weight: 800; 
+}
+.side-item { 
+    display: flex; 
+    gap: 14px; 
+    align-items: flex-start; 
+}
+.icon { 
+    flex: none; 
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%; 
+    background: var(--primary); 
+    color: var(--white); 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+.side-item p { 
+    color: var(--text); 
+}
+.side-contact { 
+    border-top: 1px solid #E3ECFB; 
+    padding-top: 20px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; color: var(--text); 
+}
+.side-contact strong { 
+    color: var(--navy); 
+}
+.side-contact i { 
+    width: 22px; 
+    color: var(--primary); 
+}
+
+
+/* ---------- Pied de page ---------- */
+.site-footer { 
+    background: var(--night); 
+    color: var(--white); 
+    padding: 28px 0; 
+}
+.footer-inner { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 16px; 
+    align-items: center; 
+    justify-content: space-between; 
+    font-size: 14px; 
+}
+.footer-inner strong { 
+    font-size: 18px; 
+    font-weight: 800; 
+}
+.footer-inner span { 
+    color: #B9C4E0; 
+}
+
+@media (max-width: 480px) {
+    .form, .side { padding: 20px; }
+}
+/* ===== RESPONSIVE : à coller à la fin de css/devis.css ===== */
+/* (remplace l'ancien bloc @media (max-width: 480px) qui s'y trouve) */
+
+/* Petits correctifs valables sur tous les écrans */
+.chip { position: relative; }
+.side-item > div { min-width: 0; }
+.side-contact a { overflow-wrap: anywhere; }
+
+/* ---------- Tablette ---------- */
+@media (max-width: 900px) {
+    .form, .side { flex: 1 1 100%; }
+    .intro { padding: 40px 0 16px; }
+    .intro p { font-size: 16px; }
+}
+
+@media (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+    .nav {
+        justify-content: center;
+        gap: 12px 20px;
+    }
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 480px) {
+    .site-header { padding: 16px 0; }
+    .logo { font-size: 22px; }
+    .nav { font-size: 14px; gap: 10px 16px; }
+    .btn-nav { padding: 10px 16px; }
+
+    .intro { padding: 32px 0 12px; }
+    .layout { padding: 16px 0 40px; gap: 20px; }
+
+    .form, .side { padding: 20px; }
+    .form { gap: 20px; }
+
+    .chip span { padding: 8px 14px; font-size: 14px; }
+    .btn { width: 100%; padding: 14px; }
+}

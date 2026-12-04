@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demander un devis</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/devis.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo"><i class="fa-solid fa-chart-line"></i>VelTrio</a>
+            <nav class="nav">
+                <a href="index.html">Accueil</a>
+                <a href="offre.html">Produits</a>
+                <a href="apropos.html">À propos</a>
+                <a href="contact.html">Contact</a>
+                <a href="devis.html" class="btn-nav">Demander un devis</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container intro">
+            <h1>Demandez votre  <span>devis gratuit</span></h1>
+            <p>Décrivez votre projet, nous vous répondons sous 24 heures.</p>
+        </section>
+
+        <section class="container layout">
+            <form class="card form" action="" method="post">
+                <div class="row">
+                    <div class="field">
+                        <label for="nom">Nom et prénom</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-user" aria-hidden="true"></i>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom et prénom" autocomplete="name" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="email">E-mail</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <input type="email" id="email" name="email" placeholder="exemple@gmail.com" autocomplete="email" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="field">
+                        <label for="telephone">Téléphone</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                            <input type="tel" id="telephone" name="telephone" placeholder="Votre numéro" autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="entreprise">Entreprise</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-building" aria-hidden="true"></i>
+                            <input type="text" id="entreprise" name="entreprise" placeholder="Nom de votre entreprise" autocomplete="organization">
+                        </div>
+                    </div>
+                </div>
+
+                <fieldset class="field">
+                    <legend>Service souhaité</legend>
+                    <div class="chips">
+                        <label class="chip"><input type="radio" name="service" value="strategie" checked><span>Stratégie marketing</span></label>
+                        <label class="chip"><input type="radio" name="service" value="reseaux"><span>Réseaux sociaux</span></label>
+                        <label class="chip"><input type="radio" name="service" value="publicite"><span>Publicité en ligne</span></label>
+                        <label class="chip"><input type="radio" name="service" value="complet"><span>Accompagnement complet</span></label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="field">
+                    <legend>Budget estimé</legend>
+                    <div class="chips">
+                        <label class="chip"><input type="radio" name="budget" value="petit"><span>Moins de 50.000 XOF</span></label>
+                        <label class="chip"><input type="radio" name="budget" value="moyen" checked><span>50.000 à 150.000 XOF</span></label>
+                        <label class="chip"><input type="radio" name="budget" value="grand"><span>Plus de 150.000 XOF</span></label>
+                        <label class="chip"><input type="radio" name="budget" value="inconnu"><span>Je ne sais pas</span></label>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <label for="message">Votre projet</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Parlez-nous de votre activité et de ce que vous souhaitez obtenir" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                    Envoyer ma demande de devis
+                </button>
+                <p class="note">Vos informations servent uniquement à répondre à votre demande.</p>
+            </form>
+
+            <aside class="card side">
+                <h2>Ce que vous obtenez</h2>
+                <div class="side-item">
+                    <span class="icon"><i class="fa-solid fa-clock"></i></span>
+                    <div><strong>Réponse sous 24 heures</strong><p>Un conseiller vous rappelle rapidement.</p></div>
+                </div>
+                <div class="side-item">
+                    <span class="icon"><i class="fa-solid fa-gift"></i></span>
+                    <div><strong>Devis gratuit</strong><p>Sans engagement de votre part.</p></div>
+                </div>
+                <div class="side-item">
+                    <span class="icon"><i class="fa-solid fa-handshake"></i></span>
+                    <div><strong>Conseils personnalisés</strong><p>Une offre adaptée à votre budget.</p></div>
+                </div>
+                <div class="side-contact">
+                    <strong>Une question avant ?</strong>
+                    <a href="https://wa.me/2250545532024"><p><i class="fa-solid fa-phone"></i> +2250545532024</p></a>
+                    <a href="mailto:daotahirou971@gmail.com"><p><i class="fa-solid fa-envelope"></i> daotahirou971@gmail.com</p></a>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <strong>VelTrio</strong>
+            <span>© 2026 VelTrio. Tous droits réservés.</span>
+        </div>
+    </footer>
+    <script src="JavaScript/devis.js"></script>
+</body>
+</html>

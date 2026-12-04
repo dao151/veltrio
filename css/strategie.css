@@ -1,0 +1,429 @@
+:root {
+    --primary: #0B5CF0;
+    --primary-hover: #0848C4;
+    --navy: #0F1E4A;
+    --night: #111C3A;
+    --pale: #EAF1FD;
+    --white: #ffffff;
+    --text: #3E4C6D;
+    --card-border: #E3ECFB;
+
+    /* Change les polices ici (elles sont déjà chargées dans ton HTML) */
+    --font-title: 'Playfair Display', serif;
+    --font-text: 'Roboto', system-ui, sans-serif;
+    --font-popin: 'Poppins', sans-serif;
+    --font-ro:'Roboto', sans-serif;
+}
+
+*, *::before, *::after { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: var(--font-ro);
+    background: var(--white);
+    color: var(--navy);
+    line-height: 1.5;
+}
+
+a { 
+    color: inherit; 
+    text-decoration: none; 
+}
+
+h1, h2, h4, legend { 
+    font-family: var(--font-popin); 
+}
+
+.container { 
+    width: min(100% - 48px, 1160px); 
+    margin: 0 auto; 
+}
+
+/* ---------- En-tête ---------- */
+.site-header { 
+    background: var(--white); 
+    padding: 20px 0; 
+}
+.header-inner { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 16px; 
+    align-items: center; 
+    justify-content: space-between; 
+}
+.logo { 
+    font-weight: 800; 
+    font-size: 24px; 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+}
+.logo i { 
+    color: var(--primary); 
+}
+.nav { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 28px; 
+    align-items: center; 
+    font-size: 15px; 
+    font-weight: 500; 
+}
+.btn-nav { 
+    background: var(--primary); 
+    color: var(--white); 
+    padding: 12px 22px; 
+    border-radius: 8px; 
+    font-weight: 700; 
+    transition: background 0.2s; 
+}
+.btn-nav:hover { 
+    background: var(--primary-hover); 
+}
+
+/* ---------- Bannière (section 1) ---------- */
+.telephone { 
+    background: var(--pale); 
+}
+
+.kadi {
+    width: min(100% - 48px, 1160px);
+    margin: 0 auto;
+    padding: 64px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+    align-items: center;
+}
+
+.isaac { 
+    flex: 1 1 460px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 20px; 
+}
+
+.isaac h5 { 
+    font-family: var(--font-text); 
+    font-size: 16px; 
+    font-weight: 500; 
+    color: var(--primary); 
+}
+.isaac h5::before { 
+    content: "←"; 
+    margin-right: 8px; 
+}
+
+.isaac h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.isaac h1 span { 
+    color: var(--primary); 
+}
+
+.isaac p { 
+    font-size: 18px; 
+    line-height: 1.6; 
+    color: var(--text); 
+    max-width: 520px; 
+}
+
+/* .btn est ici le groupe qui contient les deux boutons */
+.btn { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 12px; 
+}
+
+.btn1, .btn2 {
+    padding: 15px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: background 0.2s, color 0.2s;
+}
+.btn1 { 
+    background: var(--primary); 
+    color: var(--white); 
+    border: 2px solid var(--primary); 
+}
+.btn1:hover { 
+    background: var(--primary-hover); 
+    border-color: var(--primary-hover); 
+}
+.btn2 { 
+    border: 2px solid var(--navy); 
+    color: var(--navy); 
+}
+.btn2:hover { 
+    background: var(--navy); 
+    color: var(--white); 
+}
+
+.papson { 
+    flex: 1 1 340px; 
+    transition: 0.5s;
+}
+.papson:hover{
+    transform: translateY(30px);
+}
+.papson img { 
+    display: block; 
+    width: 100%; 
+    height: auto; 
+    border-radius: 20px; 
+}
+
+/* ---------- Sections 2 et 3 ---------- */
+#section2, #section3 {
+    width: min(100% - 48px, 1160px);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+#section2 { 
+    padding: 72px 0 24px; 
+}
+#section3 { 
+    padding: 48px 0; 
+}
+
+.papa legend { 
+    display: block; 
+    padding: 0; 
+    font-size: 32px; 
+    font-weight: 700; 
+    letter-spacing: -0.8px; 
+}
+
+.cachier { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 20px; 
+}
+
+.profil {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    background: var(--white);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 6px 20px rgba(15, 30, 74, 0.05);
+}
+
+.avatar {
+    flex: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#section2 .yacou p { 
+    font-weight: 500; 
+    padding-top: 6px; 
+}
+
+/* Section 3 : les étapes n'ont pas de carte */
+#section3 .profil { 
+    background: none; 
+    border: none; 
+    box-shadow: none; 
+    padding: 0; 
+}
+#section3 .yacou { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 8px; 
+}
+#section3 .yacou strong { 
+    font-size: 40px; 
+    font-weight: 800; 
+    line-height: 1; 
+    color: var(--primary); 
+}
+#section3 .yacou h2 { 
+    font-size: 20px; 
+}
+#section3 .yacou p { 
+    color: var(--text); 
+    line-height: 1.6; 
+}
+
+/* ---------- Bandeau final ---------- */
+.gallery {
+    width: min(100% - 48px, 1160px);
+    margin: 0 auto;
+    background: linear-gradient(90deg, #1A5FEA, #3B82F6);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.coco h4 { 
+    font-size: 26px; 
+    font-weight: 700; 
+    margin-bottom: 6px; 
+}
+.coco p { 
+    font-size: 17px; 
+    opacity: 0.95; 
+}
+
+.bouton {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--white);
+    color: var(--navy);
+    padding: 16px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: transform 0.2s;
+}
+.bouton:hover { 
+    transform: translateY(-2px); 
+}
+.profil-info img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    transition: 0.8s ;
+}
+.profil-info img:hover{
+    transform: rotate(360deg);
+}
+.profil-info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+    background: var(--white);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 6px 20px rgba(15, 30, 74, 0.05);
+    
+}
+.yacou h1{
+    font-size: 24px;
+}
+.papa h1, p{
+    text-align: center;
+}
+
+/* ---------- Pied de page ---------- */
+.site-footer { 
+    background: var(--night); 
+    color: var(--white); 
+    margin-top: 48px; 
+    padding: 28px 0; 
+}
+.footer-inner { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 16px; 
+    align-items: center; 
+    justify-content: space-between; 
+    font-size: 14px; 
+}
+.footer-inner strong { 
+    font-size: 18px; 
+    font-weight: 800; 
+}
+.footer-inner span { 
+    color: #B9C4E0; 
+}
+
+/* État initial des éléments */
+.reveal {
+    opacity: 0;
+    transform: translateY(45px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* État lorsque l'élément apparaît */
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Animation de l'image depuis la droite */
+.papson.reveal {
+    transform: translateX(60px);
+}
+
+.papson.reveal.visible {
+    transform: translateX(0);
+}
+
+/* Animation du texte depuis la gauche */
+.isaac.reveal {
+    transform: translateX(-60px);
+}
+
+.isaac.reveal.visible {
+    transform: translateX(0);
+}
+
+/* Animation des cartes */
+.profil.reveal {
+    transform: translateY(50px);
+}
+
+.profil.reveal.visible {
+    transform: translateY(0);
+}
+
+/* Effet au survol des cartes */
+.profil {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.profil:hover {
+    transform: translateY(-7px);
+}
+
+/* Respecter les préférences de mouvement */
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal.visible {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .kadi { 
+        padding: 40px 0; 
+    }
+    .gallery { 
+        padding: 24px; 
+    }
+}

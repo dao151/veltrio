@@ -1,0 +1,714 @@
+:root{
+    --primary-color: #2563EB;
+    --dark-blue: #0F172A;
+    --blue-hover: #1D4ED8;
+    --light-blue: #DBEAFE;
+    --white: #ffff;
+    --light-gray: #F8FAFC;
+    --medium-gray: #64748B;
+    --dark-gray: #334155;
+    --border-color: #CBD5E1;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: var(--white);
+    color: var(--dark-gray);
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+header{
+    margin-left: 100px;
+}
+
+h1, h2, h3 {  font-family: 'Fraunces', Georgia, serif;  }
+h5{font-family: 'Plus Jakarta Sans', system-ui, sans-serif ;}
+.app{
+    margin: 20px ;
+    
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-info {
+    display: flex;
+    gap: 20px;
+    
+}
+header{
+    margin-bottom: 25px;
+}
+.card h1{
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+.menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.menu h2{
+    font-size: 18px;
+}
+.sidebar{
+    position: relative;
+    max-width: 100%;
+    margin: 40px auto;
+    padding: 28px 60px;
+    background: linear-gradient(90deg, #dbe8ff, #cfe0ff);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.btn1{
+    text-decoration: none;
+    border: 1px solid var(--primary-color);
+    padding: 10px 15px;
+    background: var(--primary-color);
+    color: var(--white);
+    border-radius: 10px;
+    transition: 0.4s;
+}
+.btn1:hover{
+    background: var(--blue-hover);
+}
+.btn2{
+    text-decoration: none;
+    border: 1px solid var(--primary-color);
+    padding: 10px 15px;
+    color: var(--dark-blue);
+    border-radius: 10px;
+    transition: 0.4s;
+}
+.btn2:hover{
+    background: var(--primary-color);
+    color: var(--white);
+}
+.avatar{
+    width: 60px;
+    height: 40px;
+    background: var(--primary-color);
+    color: var(--white);
+    place-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+    display: grid;
+    
+}
+.avatars{
+    width: 45px;
+    height: 45px;
+    background: var(--primary-color);
+    color: var(--white);
+    place-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+    display: grid;
+    
+}
+.container  {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--white);
+    padding: 10px 20px 55px;
+}
+span{
+    color: var(--primary-color);
+}
+.navbar{
+    display: flex;
+    gap: 18px;
+    list-style: none;
+}
+.navbar a{
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    text-decoration: none;
+    color: var(--dark-blue);
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+.navbar li::after{
+    content: "";
+    display: block;
+    width: 0%;
+    height: 2px;
+    background: var(--blue-hover);
+    transition: 0.3s;
+}
+.navbar li:hover::after{
+    width: 100%;
+}
+.navbar a:hover{
+    color: var(--blue-hover);
+}
+.kadi{
+    display: flex;
+}
+#section1{
+    margin-left: 100px;
+}
+#section1 .papson:first-child {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.isaac {
+    flex: 1;
+    line-height: 1.2;            /* le texte prend 50 % */
+}
+
+
+#section1 .papson  {
+    flex: 1;            /* l'image prend 50 % */
+    justify-content: center;
+}
+#section1 img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+}
+.isaac h5 {
+    margin-bottom: 10px; 
+    color: var(--primary-color); 
+    background: var(--light-blue);
+    padding: 5px 8px;
+    width: 250px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.isaac h1 {
+    font-size: 3rem; 
+    line-height: 1.15; 
+    margin-bottom: 20px; 
+}
+.isaac p  {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    margin-bottom: 25px; 
+    color: var(--medium-gray); 
+    line-height: 1.6; 
+    font-weight: 600;
+    
+    
+}
+
+.btn {
+    display: flex;
+    gap: 15px;
+}
+.btn1, .btn2 {
+    display: inline-block;   /* corrige le chevauchement */
+}
+#section2{
+    margin: 100px 100px 50px;   
+}
+#section2 h1{
+    font-size: 30px;
+}
+#section2 p{
+     font-size: 1.05rem;
+     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+     font-weight: 500;
+}
+.papa{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   text-align: center;
+   margin-bottom: 15px;
+}
+.papa h5 {
+    margin-bottom: 10px; 
+    color: var(--primary-color); 
+    background: var(--light-blue);
+    padding: 5px 8px;
+    width: 150px;
+    border-radius: 15px;
+    text-align: center;
+}
+.cachier{
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    
+}
+.feactures .cachier{
+    flex: 1;
+}
+.profil{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+}
+.yacou h5{
+    margin: 0 0 6px;
+    font-size: 17px;
+}
+.yacou p{
+    margin: 0 0 12px;
+    color: #555;
+    font-size: 14px;
+}
+.yacou a{
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+#section3{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: 40px auto;
+    padding: 28px 60px;
+    background: var(--primary-color);
+    border-radius: 16px;
+    overflow: hidden;
+    
+}
+.coco{
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+.cta-icon{
+    font-size: 56px;
+    color: var(--white);
+}
+.tantie{
+    padding: 28px;
+    border-left: 2px solid var(--white);
+}
+.tantie h4{
+    margin: 0 0 4px;
+    font-size: 24px;
+    color: var(--white);
+}
+.tantie p{
+    margin: 0;
+    color: var(--white);
+    font-size: 16px;
+}
+.tonton{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 32px;
+    background: var(--white);
+    color: var(--dark-blue);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 50px;
+}
+.tonton i{
+    font-size: 16px;
+   
+}
+#section3::after{
+    content: "";
+    position: absolute;
+    right: -40px;
+    bottom: -60px;
+    width: 160px;
+    height: 160px;
+    background: rgba(26, 95, 224, 0.15);
+    border-radius: 50%;
+}
+#cta{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px 60px;
+  background: var(--dark-blue);
+  color: var(--white);
+}
+.logos{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 26px;
+    font-weight: 600;
+}
+.logos i{
+    font-size: 32px;
+    color: #3b82f6;
+}
+.classe p{
+    margin: 10px 0 0;
+    font-size: 14px;
+    color: var(--border-color);
+}
+#cta h5{
+    margin: 0 0 14px;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+.ecole ul{
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.ecole a{
+    color: var(--light-gray);
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: bold;
+}
+.ecole a:hover{
+    color: var(--blue-hover);
+    
+}
+.socials{
+    display: flex;
+    gap: 12px;
+}
+.socials a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: #fff;
+    color: var(--dark-blue);
+    border-radius: 50%;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s;
+}
+.socials a:hover{
+    background: var(--blue-hover);
+    columns: var(--white);
+}
+.footer-copy{
+    padding-left: 30px;
+    border-left: 2px solid var(--white);
+}
+.footer-copy p{
+    margin: 0;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+/* =====================================================
+   VelTrio : RESPONSIVE
+   À coller tout à la FIN de style.css (ou à lier après lui).
+   Rien ne change au-dessus de 1200px (sauf très grands écrans).
+   ===================================================== */
+
+html { -webkit-text-size-adjust: 100%; }
+img  { max-width: 100%; height: auto; }
+
+/* ---------- Bouton hamburger (créé par script.js) ---------- */
+.menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    color: var(--dark-blue);
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.menu-toggle:hover { background: var(--light-blue); }
+.menu-toggle:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
+
+/* ---------- Animation d'apparition (classes ajoutées par script.js) ---------- */
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible {
+    opacity: 1;
+    transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ---------- Très grands écrans (≥ 1500px) : contenu centré ---------- */
+@media (min-width: 1500px) {
+    .app { max-width: 1440px; margin: 20px auto; }
+}
+
+/* ---------- Petit laptop / grande tablette (≤ 1200px) ---------- */
+@media (max-width: 1200px) {
+    header     { margin-left: 40px; }
+    #section1  { margin-left: 40px; }
+    #section2  { margin: 30px 40px 50px; }
+
+    .isaac h1  { font-size: 2.6rem; }
+
+    /* les 3 cartes s'adaptent à la largeur disponible */
+    .cachier {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 24px;
+        align-items: stretch;
+    }
+    .profil .avatar { flex-shrink: 0; }
+
+    #section3 { padding: 28px 40px; }
+    #cta      { padding: 40px; gap: 30px; flex-wrap: wrap; }
+}
+
+/* ---------- Tablette portrait & mobile (≤ 900px) ---------- */
+@media (max-width: 900px) {
+
+    /* --- Header + menu hamburger --- */
+    header { margin-left: 0; margin-bottom: 10px; }
+    .container { flex-wrap: wrap; padding: 10px 0 15px; }
+    .logo { order: 1; }
+    .menu-toggle { display: inline-flex; order: 2; }
+
+    .navbar,
+    .logo-info { display: none; order: 3; width: 100%; }
+
+    .container.menu-open .navbar {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        padding-top: 15px;
+    }
+    .container.menu-open .logo-info {
+        display: flex;
+        gap: 12px;
+        padding-top: 18px;
+        order: 4;
+    }
+    .navbar li { padding: 12px 0; border-bottom: 1px solid var(--border-color); }
+    .navbar li::after { display: none; }
+    .logo-info .btn1,
+    .logo-info .btn2 { flex: 1; text-align: center; }
+
+    /* --- Section 1 : texte au-dessus, image dessous --- */
+    #section1 { margin-left: 0; }
+    .kadi { flex-direction: column; gap: 30px; }
+    .isaac { flex: none; }
+    #section1 .papson { flex: none; display: flex; justify-content: center; }
+    #section1 img { max-width: 420px; }
+
+    .isaac h1 { font-size: clamp(2rem, 7vw, 2.6rem); }
+    .isaac h5 { width: fit-content; max-width: 100%; }
+    .isaac p br,
+    .yacou p br { display: none; }   /* laisse le texte s'écouler librement */
+
+    /* --- Section 2 --- */
+    #section2 { margin: 30px 0 40px; }
+    #section2 h1 { font-size: 1.7rem; }
+
+    /* --- Section 3 (bandeau d'inscription) --- */
+    #section3 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 28px 24px;
+    }
+
+    /* --- Footer --- */
+    #cta {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 24px;
+        gap: 28px;
+    }
+    .ecole ul { flex-wrap: wrap; gap: 12px 20px; }
+    .footer-copy {
+        width: 100%;
+        padding-left: 0;
+        padding-top: 20px;
+        border-left: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.3);
+    }
+}
+
+/* ---------- Mobile (≤ 600px) ---------- */
+@media (max-width: 600px) {
+    .app { margin: 12px; }
+
+    .btn { flex-wrap: wrap; }
+    .btn .btn1,
+    .btn .btn2 { flex: 1 1 100%; text-align: center; }
+
+    .cachier { grid-template-columns: 1fr; }
+    .profil  { padding: 18px; }
+
+    #section3 { align-items: stretch; }
+    .coco { flex-direction: column; text-align: center; }
+    .tantie {
+        padding: 20px 0 0;
+        border-left: 0;
+        border-top: 2px solid var(--dark-blue);
+    }
+    .cta-icon { font-size: 44px; }
+    .tonton { width: 100%; justify-content: center; }
+
+    .popo, .socials { justify-content: flex-start; }
+}
+
+/* ---------- Très petits écrans (≤ 380px) ---------- */
+@media (max-width: 380px) {
+    .isaac h1 { font-size: 1.8rem; }
+    .logo h2  { font-size: 1.3rem; }
+    .avatar   { width: 40px; height: 40px; }
+    #cta, #section3 { padding-left: 16px; padding-right: 16px; }
+}
+/* =====================================================
+   VelTrio : TRANSITIONS AU SCROLL
+   ===================================================== */
+
+/* ---------- Header collant ---------- */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: margin-bottom 0.3s ease;
+}
+.container {
+    transition: padding 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+/* État "après un petit scroll" (classe ajoutée par script.js) */
+header.scrolled .container {
+    padding-top: 10px;
+    padding-bottom: 15px;
+    background: rgba(255, 255, 255, 0.92);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    border-radius: 0 0 16px 16px;
+}
+
+/* Le header rétrécit de 40px : on compense pour éviter tout saut de page */
+@media (min-width: 901px) {
+    header.scrolled { margin-bottom: 65px; }
+}
+
+/* ---------- Barre de progression de lecture ---------- */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), #7C3AED);
+    transform-origin: left;
+    transform: scaleX(0);
+    z-index: 200;
+    pointer-events: none;
+}
+
+/* ---------- Apparition : texte depuis la gauche, image depuis la droite ---------- */
+.reveal-left  { transform: translateX(-40px); }
+.reveal-right { transform: translateX(40px); }
+.reveal-left.visible,
+.reveal-right.visible { transform: none; }
+
+/* Sur tablette/mobile : montée simple (évite un défilement horizontal parasite) */
+@media (max-width: 900px) {
+    .reveal-left,
+    .reveal-right { transform: translateY(24px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header, .container { transition: none; }
+    .reveal-left, .reveal-right { transform: none; }
+}
+/* Section sidebar */
+.sidebar {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.card h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Organisation des éléments */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.menu-info {
+    padding: 20px;
+    border-radius: 12px;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.menu-info h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.menu-info p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Tablettes */
+@media screen and (max-width: 768px) {
+    .menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card {
+        padding: 15px;
+    }
+}
+
+/* Téléphones */
+@media screen and (max-width: 480px) {
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-info {
+        padding: 15px;
+    }
+
+    .menu-info h2 {
+        font-size: 18px;
+    }
+
+    .menu-info p {
+        font-size: 14px;
+    }
+
+    .card h1 {
+        font-size: 23px;
+    }
+}

@@ -1,0 +1,174 @@
+:root {
+    --primary-color: #2563EB;
+    --dark-blue: #0F172A;
+    --blue-hover: #1D4ED8;
+    --light-blue: #DBEAFE;
+    --white: #ffffff;
+    --light-gray: #F8FAFC;
+    --medium-gray: #64748B;
+    --dark-gray: #334155;
+    --border-color: #CBD5E1;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background: var(--light-blue);
+    color: var(--dark-gray);
+    line-height: 1.5;
+}
+
+.contact {
+    width: min(100% - 32px, 560px);
+    margin: 0 auto;
+    padding: 64px 0;
+}
+
+/* ---------- En-tête ---------- */
+.contact-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: clamp(30px, 6vw, 44px);
+    line-height: 1.15;
+    color: var(--dark-blue);
+    margin-bottom: 12px;
+}
+
+.accent {
+    color: var(--primary-color);
+}
+
+.contact-header p {
+    color: var(--medium-gray);
+}
+
+/* ---------- Formulaire ---------- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: var(--white);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.field a{
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark-blue);
+}
+
+.input-wrap {
+    position: relative;
+}
+
+.input-wrap i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--medium-gray);
+    pointer-events: none;
+}
+
+input,
+textarea {
+    width: 100%;
+    font: inherit;
+    color: var(--dark-blue);
+    background: var(--light-gray);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+input {
+    padding-left: 42px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+::placeholder {
+    color: var(--medium-gray);
+    opacity: 0.8;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    background: var(--white);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.18);
+}
+
+/* Erreur seulement après que l'utilisateur a écrit quelque chose */
+input:user-invalid,
+textarea:user-invalid {
+    border-color: #DC2626;
+}
+
+/* ---------- Bouton ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font: inherit;
+    font-weight: 600;
+    color: var(--white);
+    background: var(--primary-color);
+    border: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.btn-info{
+    text-align: center;
+}
+.btn-info a{
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: var(--blue-hover);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--dark-blue);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .contact { padding: 40px 0; }
+    .contact-form { padding: 20px; }
+}

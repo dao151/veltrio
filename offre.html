@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>offres</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/offre.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo"><i class="fa-solid fa-chart-line"></i>VelTrio</a>
+            <nav class="nav">
+                <a href="index.html">Accueil</a>
+                <a href="offre.html">Produits</a>
+                <a href="apropos.html">À propos</a>
+                <a href="contact.html">Contact</a>
+                <a href="devis.html" class="btn-nav">Demander un devis</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <h5>Nos produit</h5>
+            <div class="banner">
+                <h1>Choisissez l'offre qui vous <span>correspond</span></h1>
+                <p>Une phrase pour aider le visiteur à choisir.</p>
+                <div class="chips">
+                    <label  class="chip"><input type="radio" name="Tous" id="tous" checked><span>Tous</span></label>
+                    <label  class="chip"><input type="radio" name="Tous" id="reseau"><span>Réseau Sociaux</span></label>
+                    <label  class="chip"><input type="radio" name="Tous" id="strategie"><span>Stratégie</span></label>
+                    <label  class="chip"><input type="radio" name="Tous" id="publicite"><span>Publicité</span></label>
+                </div>
+            </div>
+            <div class="container">
+                <div class="card" data-category="strategie">
+                <img src="images/audit-marketing.png" alt="marketing" width="280px" height="155px">
+                <div class="card-body">
+                    <h2>Audit-marketing</h2>
+                    <p>Un diagnostic complet de votre présence et de vos concurrents.</p>
+                    <h6>A parir de <strong>50.000 FCFA</strong></h6>
+                    <a href="devis.html" class="btn">Démander un devis</a>
+                </div>
+            </div>
+
+             <div class="card" data-category="reseau">
+                <img src="images/reseaux-sociaux.png" alt="reseau" class="card-img" width="255px" height="155px">
+                <div class="card-body">
+                    <h2>Pack réseaux sociaux</h2>
+                    <p>Contenus réguliers et animation de vos comptes chaque mois.</p>
+                    <h6>A parir de <strong>80.000 FCFA</strong></h6>
+                    <a href="devis.html" class="btn">Démander un devis</a>
+                </div>
+            </div>
+
+             <div class="card" data-category="publicite">
+                <img src="images/campagne-publicitaire.png" alt="pub" class="card-img" width="255px" height="155px">
+                <div class="card-body">
+                    <h2>Campagne publicitaire</h2>
+                    <p>Annonces ciblées pour attirer des visiteurs qualifiés.</p>
+                    <h6>A parir de <strong>100.000 FCFA</strong></h6>
+                    <a href="devis.html" class="btn">Démander un devis</a>
+                </div>
+            </div>
+
+             <div class="card" data-category="strategie reseau publicite">
+                <img src="images/accompagnement-complet.png" alt="marketing" class="card-img" width="255px" height="155px">
+                <div class="card-body">
+                    <h2>Accompagnement complet</h2>
+                    <p>Stratégie, contenu et publicité réunis avec un suivi dédié.</p>
+                    <h6>A parir de <strong>150.000 FCFA</strong></h6>
+                    <a href="devis.html" class="btn" >Démander un devis</a>
+                </div>
+            </div>
+            </div>
+            <a href="#" class="btn-info">Voir tous les produits</a>
+        </section>
+        <section class="gallery">
+            <div class="coco">
+                <h4>Vous hésitez entre plusieurs offres ?</h4>
+                <p> Nous vous conseillons gratuitement.</p>
+            </div>
+            <a href="contact.html" class="bouton">
+                <i class="fa-solid fa-user"></i> Nous contacter
+            </a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <strong>VelTrio</strong>
+            <span>© 2026 VelTrio. Tous droits réservés.</span>
+        </div>
+    </footer>
+
+    <script src="JavaScript/offre.js"></script>
+</body>
+</html>
